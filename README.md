@@ -7,6 +7,8 @@ Curto programar e mexer com controle e jogo no PC. Hoje meu foco é o **DS4Windo
 ### 🎮 Projeto em destaque
 **[DS4Windows BR](https://github.com/dichav4/DS4Windows-BR)**: DS4Windows em português (pt-BR) para usar controles de PlayStation e Nintendo no PC, com controle 3D em tempo real, perfis por jogo, histórico de bateria e mais.
 
+<a href="https://github.com/dichav4/DS4Windows-BR/releases/latest"><img src="https://img.shields.io/github/v/release/dichav4/DS4Windows-BR?style=for-the-badge&label=vers%C3%A3o&color=7355dd" alt="Última versão"/></a>
+<a href="https://github.com/dichav4/DS4Windows-BR/releases"><img src="https://img.shields.io/github/downloads/dichav4/DS4Windows-BR/total?style=for-the-badge&label=downloads&color=7355dd" alt="Downloads"/></a>
 <a href="https://github.com/dichav4/DS4Windows-BR/stargazers"><img src="https://img.shields.io/github/stars/dichav4/DS4Windows-BR?style=for-the-badge&color=7355dd" alt="Estrelas"/></a>
 
 ### Outras redes sociais que você pode me encontrar:
