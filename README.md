@@ -2,7 +2,6 @@
 
 <img src="https://komarev.com/ghpvc/?username=dichav4&label=Visitas&color=blueviolet&style=for-the-badge" alt="Visitas ao perfil"/>
 
-Curto programar e mexer com controle e jogo no PC. Hoje meu foco é o **DS4Windows BR**.
 
 ### 🎮 Projeto em destaque
 **[DS4Windows BR](https://github.com/dichav4/DS4Windows-BR)**: DS4Windows em português (pt-BR) para usar controles de PlayStation e Nintendo no PC, com controle 3D em tempo real, perfis por jogo, histórico de bateria e mais.
